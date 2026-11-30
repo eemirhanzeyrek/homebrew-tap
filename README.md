@@ -12,6 +12,7 @@ All formulae in this tap are automatically updated via GitHub Actions whenever a
 | :--- | :--- | :--- | :--- |
 | **`portonf`** | Cross-platform Rust TUI & CLI to inspect active ports, detect developer projects, and safely stop processes | `brew install eemirhanzeyrek/tap/portonf` | [eemirhanzeyrek/portonf](https://github.com/eemirhanzeyrek/portonf) |
 | **`untag`** | Fast, zero-dependency metadata stripper for JPEG, PNG, WebP, PDF, Office docs, and OS attributes (TUI + CLI) | `brew install eemirhanzeyrek/tap/untag` | [eemirhanzeyrek/untag](https://github.com/eemirhanzeyrek/untag) |
+| **`zedev-skill`** | Cross-agent skill & pre-flight App Store, Google Play, and Web audit CLI for Codex, Claude Code, Antigravity & Copilot | `brew install eemirhanzeyrek/tap/zedev-skill` | [eemirhanzeyrek/zedev-skill](https://github.com/eemirhanzeyrek/zedev-skill) |
 
 *(New tools will be added to this table as they are published.)*
 
@@ -93,7 +94,8 @@ brew untap eemirhanzeyrek/tap
 homebrew-tap/
 ├── Formula/
 │   ├── portonf.rb      # Auto-updated on every portonf v* release
-│   └── untag.rb        # Auto-updated on every untag v* release
+│   ├── untag.rb        # Auto-updated on every untag v* release
+│   └── zedev-skill.rb  # Auto-updated on every zedev-skill v* release
 └── README.md           # Documentation & formula catalog
 ```
 
