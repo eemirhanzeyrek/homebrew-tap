@@ -1,26 +1,26 @@
 class Untag < Formula
   desc "Fast, zero-dependency metadata stripper with an interactive TUI and CLI"
   homepage "https://github.com/eemirhanzeyrek/untag"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.3.0/untag_0.3.0_darwin_arm64.tar.gz"
-      sha256 "72841652a7f70fd912e7b58c535b24ed58992954b190a157b51c912351f17a15"
+      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.4.0/untag_0.4.0_darwin_arm64.tar.gz"
+      sha256 "1e309a52909212056f8e2f380694cc135dd3cb85cea8e5959c88eb083c1c2148"
     else
-      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.3.0/untag_0.3.0_darwin_amd64.tar.gz"
-      sha256 "71f8188538247af3805c4a2bb78c4b74dad7cddb5b7bab0ab38a9c197d76c4dc"
+      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.4.0/untag_0.4.0_darwin_amd64.tar.gz"
+      sha256 "8ef19e53818869b06e5579b46b326b1b2dc36d8dbf82c299fc47d324db14e041"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.3.0/untag_0.3.0_linux_arm64.tar.gz"
-      sha256 "bbce5c9a2b5baa93a15450e9d22551d7b37afbc75624b5527750dba111966396"
+      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.4.0/untag_0.4.0_linux_arm64.tar.gz"
+      sha256 "af53292fbf94fcc148f5450d226dbde76aebf93fc31fa3fcb7214a132e1bc1ea"
     else
-      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.3.0/untag_0.3.0_linux_amd64.tar.gz"
-      sha256 "5fa4e3c01100d9d09fb9cd893768efe5b70cc9d571f986a5b057c8279cf3bcb7"
+      url "https://github.com/eemirhanzeyrek/untag/releases/download/v0.4.0/untag_0.4.0_linux_amd64.tar.gz"
+      sha256 "70ec77a516a5c04ca36fe364ed1b9fc82dd2c155bac98ea1fd1a9bb4830c918c"
     end
   end
 
