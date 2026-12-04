@@ -10,6 +10,7 @@ All formulae in this tap are automatically updated via GitHub Actions whenever a
 
 | Formula | Description | Install Command | Repository |
 | :--- | :--- | :--- | :--- |
+| **`packtra`** | Lightweight, rootless Rust TUI for monitoring live per-process network traffic | `brew install eemirhanzeyrek/tap/packtra` | [eemirhanzeyrek/packtra](https://github.com/eemirhanzeyrek/packtra) |
 | **`portonf`** | Cross-platform Rust TUI & CLI to inspect active ports, detect developer projects, and safely stop processes | `brew install eemirhanzeyrek/tap/portonf` | [eemirhanzeyrek/portonf](https://github.com/eemirhanzeyrek/portonf) |
 | **`untag`** | Fast, zero-dependency metadata stripper for JPEG, PNG, WebP, PDF, Office docs, and OS attributes (TUI + CLI) | `brew install eemirhanzeyrek/tap/untag` | [eemirhanzeyrek/untag](https://github.com/eemirhanzeyrek/untag) |
 | **`zedev-skill`** | Cross-agent skill & pre-flight App Store, Google Play, and Web audit CLI for Codex, Claude Code, Antigravity & Copilot | `brew install eemirhanzeyrek/tap/zedev-skill` | [eemirhanzeyrek/zedev-skill](https://github.com/eemirhanzeyrek/zedev-skill) |
@@ -93,6 +94,7 @@ brew untap eemirhanzeyrek/tap
 ```text
 homebrew-tap/
 ├── Formula/
+│   ├── packtra.rb      # Auto-updated on every packtra v* release
 │   ├── portonf.rb      # Auto-updated on every portonf v* release
 │   ├── untag.rb        # Auto-updated on every untag v* release
 │   └── zedev-skill.rb  # Auto-updated on every zedev-skill v* release
