@@ -1,26 +1,26 @@
 class Packtra < Formula
   desc "Lightweight, cross-platform terminal UI for monitoring live per-process network traffic"
   homepage "https://github.com/eemirhanzeyrek/packtra"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.0/packtra-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "40d0b91e4c6fb420a51d7c4e99d4b2314412cc71c7b39614658e08a622fafc14"
+      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.1/packtra-v0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "8789d9c8242abced124b4c010fcfde6ac20ee0afdab9c67dbde394112369da55"
     else
-      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.0/packtra-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c82904a56719fdd082fcd079bb98da695a47511f0023d79782b73cdd72218397"
+      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.1/packtra-v0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "34e38aa4fb3ed8784a8ec5be4f994cfaa0c4094978f8d34627e244d63c14e0c5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.0/packtra-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "58f029ab6509aafb4e7ec723b04daa03a433ce8698b42b0fc45ab952d9af0cad"
+      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.1/packtra-v0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0e1c34a900f96a2a194a2c754ef453c694bcea1d3ed4714466b496d767d7e116"
     else
-      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.0/packtra-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8920a6ac375cc032e62d4c39d6baacf68afc3ce2c91139de1ad21ffe200fcab0"
+      url "https://github.com/eemirhanzeyrek/packtra/releases/download/v0.3.1/packtra-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3d6594b784d0b04bab519c6d6f11b1cb9895d57adfa5eae487d5d3d069ab4686"
     end
   end
 
