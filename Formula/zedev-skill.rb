@@ -1,9 +1,9 @@
 class ZedevSkill < Formula
   desc "Cross-agent skill and pre-flight store/web audit CLI for AI coding agents"
   homepage "https://github.com/eemirhanzeyrek/zedev-skill"
-  url "https://github.com/eemirhanzeyrek/zedev-skill/archive/refs/tags/v1.7.0.tar.gz"
-  version "1.7.0"
-  sha256 "964080b8266fd2fe837ddf6a32557efd47ecc23f8ca60b1e7d1f870c168d84e3"
+  url "https://github.com/eemirhanzeyrek/zedev-skill/archive/refs/tags/v1.8.0.tar.gz"
+  version "1.8.0"
+  sha256 "a18ba5b04f3ea72929fd434e8199668baccacce6a28bb8a35fe695dc3f02fcbe"
   license "MIT"
 
   depends_on "node"
